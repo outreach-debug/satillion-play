@@ -1,0 +1,10 @@
+{
+  "name": "One in a SATillion",
+  "short_name": "SATillion",
+  "description": "The daily SAT rare answer game by Coaching With Shuja.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#EDEAFF",
+  "theme_color": "#EDEAFF",
+  "icons": [{ "src": "./brand/cws-logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }]
+}
